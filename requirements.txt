@@ -1,0 +1,3 @@
+EZGmail
+google-cloud-aiplatform
+vertexai
